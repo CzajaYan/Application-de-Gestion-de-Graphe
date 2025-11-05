@@ -1,0 +1,5 @@
+javac control/*.java ui/*.java tools/*.java model/*.java Main.java
+java Main
+
+
+(compiler quand on se trouve dans le meme repertoire que la classe Main)
